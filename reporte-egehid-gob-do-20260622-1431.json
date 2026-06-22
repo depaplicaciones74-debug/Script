@@ -1,0 +1,39 @@
+{
+  "url": "https://egehid.gob.do/noticias/",
+  "date": "2026-06-22T14:31:41.881484",
+  "summary": {
+    "fallas": 1,
+    "advertencias": 3,
+    "errores": 0,
+    "criterios_ok": 4,
+    "total_criterios": 6
+  },
+  "findings": [
+    {
+      "type": "ADVERTENCIA",
+      "criterion": "C5-reading-order",
+      "message": "La página tiene 2 elementos H1 — debería tener solo uno"
+    },
+    {
+      "type": "ADVERTENCIA",
+      "criterion": "C6-keyboard-nav",
+      "message": "El menú principal no está dentro de un <nav> — los lectores de pantalla no lo identifican como región de navegación"
+    },
+    {
+      "type": "ADVERTENCIA",
+      "criterion": "C6-keyboard-nav",
+      "message": "Marcado del menú mejorable: 10 usan <a> en vez de <button> (los <a> no responden a Espacio de forma nativa); 10 carecen de aria-expanded (el lector no sabe si está abierto)"
+    },
+    {
+      "type": "FALLA",
+      "criterion": "C6-keyboard-nav",
+      "message": "5 submenú(s) NO se abren con la tecla Espacio ni al enfocar el disparador — inaccesibles por teclado",
+      "context": "\"\"Nosotros\"\", \"\"Responsabilidad social\"\", \"\"Monitoreo hídrico\"\" ... y 2 más"
+    },
+    {
+      "type": "INFO",
+      "criterion": "C6-keyboard-nav",
+      "message": "Se probaron empíricamente 5 de 10 submenús (límite configurable en config.MAX_TRIGGERS_TO_SIMULATE)"
+    }
+  ]
+}

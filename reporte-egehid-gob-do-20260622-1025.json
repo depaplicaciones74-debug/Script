@@ -1,0 +1,58 @@
+{
+  "url": "https://egehid.gob.do/noticias/",
+  "date": "2026-06-22T10:25:47.469020",
+  "summary": {
+    "fallas": 2,
+    "advertencias": 7,
+    "criterios_ok": 3,
+    "total_criterios": 6
+  },
+  "findings": [
+    {
+      "type": "ADVERTENCIA",
+      "criterion": "C1-alt-text",
+      "message": "431 imagen(es) con alt no descriptivo",
+      "context": "\"image\", \"image\", \"image\" ... y 428 más"
+    },
+    {
+      "type": "ADVERTENCIA",
+      "criterion": "C5-reading-order",
+      "message": "La página tiene 2 elementos H1 — debería tener solo uno"
+    },
+    {
+      "type": "ADVERTENCIA",
+      "criterion": "C5-reading-order",
+      "message": "Sin <nav> con lista de navegación — el menú principal no está marcado como región de navegación"
+    },
+    {
+      "type": "ADVERTENCIA",
+      "criterion": "C6-keyboard-nav",
+      "message": "El menú principal no está dentro de un elemento <nav> — los lectores de pantalla no pueden identificarlo como región de navegación"
+    },
+    {
+      "type": "ADVERTENCIA",
+      "criterion": "C6-keyboard-nav",
+      "message": "8 submenú(s) con trigger <a href=\"#\">: \"Nosotros\", \"Responsabilidad social\", \"Monitoreo hídrico\" ... y 5 más — los <a> no responden a Spacebar (solo Enter). Cambiar a <button>."
+    },
+    {
+      "type": "ADVERTENCIA",
+      "criterion": "C6-keyboard-nav",
+      "message": "3 submenú(s) con trigger <a href=\"url real\">: \"Centrales de acumulación de energía por \", \"Centrales de acumulación de energía por \", \"Sala de prensa\" — al presionar Enter navega en lugar de abrir el submenú; el submenú puede ser inaccesible"
+    },
+    {
+      "type": "ADVERTENCIA",
+      "criterion": "C6-keyboard-nav",
+      "message": "11 trigger(s) sin aria-expanded: \"Nosotros\", \"Responsabilidad social\", \"Monitoreo hídrico\" ... y 8 más — los lectores de pantalla no saben si el submenú está abierto o cerrado"
+    },
+    {
+      "type": "FALLA",
+      "criterion": "C6-keyboard-nav",
+      "message": "Submenú \"\": Spacebar NO abre el submenú"
+    },
+    {
+      "type": "FALLA",
+      "criterion": "C6-keyboard-nav",
+      "message": "Submenú \"\": Spacebar NO abre el submenú"
+    }
+  ]
+}

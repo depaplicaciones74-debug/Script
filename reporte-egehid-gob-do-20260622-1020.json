@@ -1,0 +1,28 @@
+{
+  "url": "https://egehid.gob.do/noticias/",
+  "date": "2026-06-22T10:20:09.522845",
+  "summary": {
+    "fallas": 0,
+    "advertencias": 2,
+    "criterios_ok": 3,
+    "total_criterios": 6
+  },
+  "findings": [
+    {
+      "type": "ADVERTENCIA",
+      "criterion": "C1-alt-text",
+      "message": "431 imagen(es) con alt no descriptivo",
+      "context": "\"image\", \"image\", \"image\" ... y 428 más"
+    },
+    {
+      "type": "ADVERTENCIA",
+      "criterion": "C5-reading-order",
+      "message": "La página tiene 2 elementos H1 — debería tener solo uno"
+    },
+    {
+      "type": "INFO",
+      "criterion": "C6-keyboard-nav",
+      "message": "No se detectaron submenús desplegables en el menú principal"
+    }
+  ]
+}
